@@ -1,0 +1,6 @@
+scenario,orders,unassigned_at_9_days,min_days
+Baseline A,9215,0,9
+Capacity -10%,9215,273,10
+Approach B,9215,0,7
+B with -10%,9215,0,8
+Orders +10%,10137,197-219 (median 209),10-10
